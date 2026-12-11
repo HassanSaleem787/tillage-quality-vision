@@ -1,0 +1,12 @@
+5-fold CV accuracy (train set): 0.959 +/- 0.038
+Test accuracy: 0.967
+
+              precision    recall  f1-score   support
+
+        good       0.94      0.97      0.95        30
+      medium       0.97      0.93      0.95        30
+        poor       1.00      1.00      1.00        30
+
+    accuracy                           0.97        90
+   macro avg       0.97      0.97      0.97        90
+weighted avg       0.97      0.97      0.97        90

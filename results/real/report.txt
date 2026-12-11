@@ -1,0 +1,26 @@
+Photos: 861  (low 198, medium 150, high 513)
+Survey dates: 6
+
+MAIN TEST: 80/20 split  ->  688 training photos, 173 test photos
+  MAE              7.7 %-points
+  R2              0.90
+  Class accuracy  0.86
+  Baseline MAE    30.0 %-points  (always guess the training mean)
+
+Per-class results on the test photos:
+              precision    recall  f1-score   support
+
+         low       0.88      0.75      0.81        40
+      medium       0.61      0.67      0.63        30
+        high       0.93      0.96      0.95       103
+
+    accuracy                           0.86       173
+   macro avg       0.81      0.79      0.80       173
+weighted avg       0.87      0.86      0.86       173
+
+EXTRA CHECK: leave-date-out (6 folds, one survey date held out each time)
+  MAE             13.8 %-points
+  R2              0.69
+  Class accuracy  0.74
+
+Green cover (ExG) vs measured fGV: r = 0.86

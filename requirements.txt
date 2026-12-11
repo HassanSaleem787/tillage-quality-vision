@@ -1,0 +1,10 @@
+numpy
+opencv-python
+scikit-image
+scikit-learn
+pandas
+matplotlib
+joblib
+# optional, only for src/train_cnn.py
+# torch
+# torchvision

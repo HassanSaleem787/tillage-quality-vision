@@ -1,0 +1,5 @@
+data/
+results/model.joblib
+results/real/model.joblib
+results/*.pt
+__pycache__/
